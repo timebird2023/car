@@ -1,0 +1,6 @@
+{
+  "name": "تخياط PRO | TEKHYAT PRO",
+  "description": "محاكي قيادة وتخياط جزائري واقعي ثلاثي الأبعاد مع لمبرياج يدوي، فيزياء دقيقة، إشارات مرور كاملة، خرائط الجزائر ووهران، وبروسيات الشرطة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

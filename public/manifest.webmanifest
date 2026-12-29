@@ -1,0 +1,12 @@
+{
+  "name": "تخياط PRO | TEKHYAT PRO",
+  "short_name": "تخياط PRO",
+  "description": "محاكي قيادة وتخياط جزائري ثلاثي الأبعاد مع لمبرياج يدوي، إشارات مرور كاملة، وبروسيات الشرطة.",
+  "start_url": "./",
+  "display": "fullscreen",
+  "orientation": "landscape",
+  "background_color": "#0d1117",
+  "theme_color": "#0d1117",
+  "lang": "ar",
+  "dir": "rtl"
+}
